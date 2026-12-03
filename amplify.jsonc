@@ -1,0 +1,10 @@
+{
+  "name": "notesapp",
+  "deploy": {
+    // Not "npm ci": @aws-amplify/data-construct and graphql-api-construct ship
+    // bundled dependencies that don't match each other, so `npm ci` refuses any lock file.
+    "install": "npm install",
+    "build": "npm run build",
+    "output_directory": "dist"
+  }
+}
